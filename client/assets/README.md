@@ -1,0 +1,2 @@
+# Expo Assets Directory
+Place icon.png, splash.png, adaptive-icon.png, and favicon.png here.
