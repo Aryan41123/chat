@@ -22,10 +22,8 @@ export const getBaseUrl = () => {
     }
   }
 
-  if (Platform.OS === "android") {
-    return "http://10.0.2.2:5000";
-  }
-  return "http://localhost:5000";
+  // Fallback to live deployed Render cloud backend inside standalone APK builds
+  return "https://chat-uqn7.onrender.com";
 };
 
 export const CONFIG = {
