@@ -1,6 +1,11 @@
 # 💬 Chat App — Real-Time Full-Stack Messaging Platform
 
 > **🌐 Live Backend Server URL:** [https://chat-uqn7.onrender.com](https://chat-uqn7.onrender.com) *(Deployed and Live on Render)*
+>
+> **🔑 Demo / Test Credentials (for instant testing):**
+> * **Demo User 1:** `Email: arya@gmail.com` | `Password: 123456`
+> * **Demo User 2:** `Email: natasha@gmail.com` | `Password: 123456`
+> *(Tip: Log into User 1 on your phone and User 2 on an emulator/second device to test instant double checkmarks `✓✓` and live typing right before your eyes!)*
 
 A modern, high-performance, real-time 1-on-1 chat application built with **React Native (Expo)**, **Node.js/Express**, **MongoDB**, and **Socket.IO**. Designed with sleek aesthetics inspired by iMessage and Telegram, featuring zero-latency WebSockets, live typing indicators, online presence tracking, instant single/double checkmark read receipts, and rich photo sharing.
 
