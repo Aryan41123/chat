@@ -37,8 +37,8 @@ export const CONFIG = {
     return getBaseUrl();
   },
   STORAGE_KEYS: {
-    TOKEN: "@antigravity_jwt_token",
-    USER: "@antigravity_user_data",
+    TOKEN: "@apss_jwt_token",
+    USER: "@apss_user_data",
   },
 };
 
